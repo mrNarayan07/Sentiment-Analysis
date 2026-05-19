@@ -1,6 +1,3 @@
-import os
-os.environ["TRANSFORMERS_OFFLINE"] = "1"
-os.environ["HF_DATASETS_OFFLINE"] = "1"
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -21,7 +18,6 @@ def load_model():
         "sentiment-analysis",
         model="cardiffnlp/twitter-roberta-base-sentiment-latest",
         top_k=None,   # returns scores for ALL labels
-	local_files_only=True
     )
 
 # ─── Helper: run model + clean output ────────────────────────────────────────
