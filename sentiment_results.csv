@@ -1,0 +1,11 @@
+text,Sentiment,Confidence (%)
+ I love it!,Positive,97.46
+ total waste of money.,Negative,86.89
+ nothing special about it.,Neutral,55.93
+ will come back again.,Neutral,58.13
+,Neutral,68.09
+ met my basic expectations.,Neutral,60.2
+ highly recommend!,Positive,94.58
+ very disappointed.,Negative,87.88
+ decent value for the price.,Positive,59.83
+,Neutral,68.09
